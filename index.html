@@ -1,0 +1,490 @@
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noemi — блог о творчестве, спорте и образе жизни</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <!-- Шапка -->
+    <header class="header">
+      <div class="container">
+        <div class="header-top">
+          <a href="#" class="logo">
+            <img src="/svg/noemi-logo.svg" alt="Noemi логотип" />
+          </a>
+          <!-- Бургер-меню (виден на планшете и мобильном) -->
+          <button class="burger" aria-label="Меню">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+          </button>
+          <!-- Навигация (десктоп) -->
+          <nav class="header-nav">
+            <ul class="menu">
+              <li><a href="#">Главная</a></li>
+              <li><a href="#">Посты</a></li>
+              <li><a href="#">Статьи</a></li>
+              <li><a href="#">Теги</a></li>
+              <li><a href="#">Темы</a></li>
+              <li><a href="#">Контакты</a></li>
+            </ul>
+          </nav>
+        </div>
+        <h1 class="banner-title">Блог о творчестве, спорте и образе жизни</h1>
+      </div>
+    </header>
+
+    <!-- Секция "Сейчас в тренде" -->
+    <section class="trends">
+      <div class="container">
+        <h2 class="trends-title">Сейчас в тренде</h2>
+        <div class="trends-grid">
+          <article class="trend-card trend-card-1">
+            <a href="#" class="trend-link">
+              <div class="trend-content">
+                <div class="trend-category">LIFESTYLE INTERIOR</div>
+                <h3 class="trend-title">Сад на подоконнике</h3>
+              </div>
+            </a>
+          </article>
+          <article class="trend-card trend-card-2">
+            <a href="#" class="trend-link">
+              <div class="trend-content">
+                <div class="trend-category">FOOD</div>
+                <h3 class="trend-title">
+                  Сыры на красивых картинках из интернета: какие они на вкус?
+                </h3>
+              </div>
+            </a>
+          </article>
+          <article class="trend-card trend-card-3">
+            <a href="#" class="trend-link">
+              <div class="trend-content">
+                <div class="trend-category">TRAVEL HEALTH</div>
+                <h3 class="trend-title">Собираемся в первый поход в горы</h3>
+              </div>
+            </a>
+          </article>
+          <article class="trend-card trend-card-4">
+            <a href="#" class="trend-link">
+              <div class="trend-content">
+                <div class="trend-category">FOOD HEALTH</div>
+                <h3 class="trend-title">Сколько витамина С в лимонах?</h3>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Основной контент -->
+    <main class="main">
+      <div class="container content-wrapper">
+        <div class="main-content">
+          <div class="posts-grid">
+            <!-- Пост 1 -->
+            <article class="post-card">
+              <div class="post-image">
+                <img
+                  src="/img/last-post1.jpg"
+                  alt="Горный пейзаж на рассвете"
+                />
+              </div>
+              <div class="post-content">
+                <div class="post-category"><a href="#">TRAVEL HEALTH</a></div>
+                <h2 class="post-title">
+                  <a href="#"
+                    >10 мест, ради которых стоит проснуться на рассвете</a
+                  >
+                </h2>
+                <div class="post-meta">
+                  <span>10 июня 2019</span> <span>Неизвестный автор</span>
+                </div>
+                <p class="post-excerpt">
+                  Итак, вы в Питере. Раннее утро. Лед с рек и каналов уже ушел,
+                  запущены фонтаны города... Музеи еще закрыты. Что посмотреть?
+                </p>
+              </div>
+            </article>
+            <!-- Пост 2 -->
+            <article class="post-card">
+              <div class="post-image">
+                <img
+                  src="/img/last-post2.jpg"
+                  alt="Девушка занимается йогой дома"
+                />
+              </div>
+              <div class="post-content">
+                <div class="post-category">
+                  <a href="#">HEALTH LIFESTYLE</a>
+                </div>
+                <h2 class="post-title">
+                  <a href="#">Йога для начинающих в домашних условиях</a>
+                </h2>
+                <div class="post-meta">
+                  <span>10 июня 2019</span> <span>Неизвестный автор</span>
+                </div>
+                <p class="post-excerpt">
+                  Расскажем, какие упражнения выбрать и как сделать коврик для
+                  занятий йогой из того, что можно найти в шкафу
+                </p>
+              </div>
+            </article>
+            <!-- Пост 3 -->
+            <article class="post-card">
+              <div class="post-image">
+                <img
+                  src="/img/last-post3.jpg"
+                  alt="Толпа на музыкальном фестивале"
+                />
+              </div>
+              <div class="post-content">
+                <div class="post-category"><a href="#">MUSIC</a></div>
+                <h2 class="post-title">
+                  <a href="#">Лучшие музыкальные фестивали этого лета</a>
+                </h2>
+                <div class="post-meta">
+                  <span>10 июня 2019</span> <span>Неизвестный автор</span>
+                </div>
+                <p class="post-excerpt">
+                  Лето на носу, а с ним и музыкальные фестивали. На каком же из
+                  них вы разобьёте свою палатку? Мы составили список лучших
+                  летних фестивалей по всему миру.
+                </p>
+              </div>
+            </article>
+            <!-- Пост 4 -->
+            <article class="post-card">
+              <div class="post-image">
+                <img src="/img/last-post4.jpg" alt="Кулинарный мастер-класс" />
+              </div>
+              <div class="post-content">
+                <div class="post-category"><a href="#">LIFESTYLE FOOD</a></div>
+                <h2 class="post-title">
+                  <a href="#">Наукоёмкий подход к кулинарии</a>
+                </h2>
+                <div class="post-meta">
+                  <span>10 июня 2019</span> <span>Неизвестный автор</span>
+                </div>
+                <p class="post-excerpt">
+                  Узнаем основы проектирования новых пищевых и около-пищевых
+                  опытов, вскроем физику, химию и микробиологию еды.
+                </p>
+              </div>
+            </article>
+            <!-- Пост 5 -->
+            <article class="post-card">
+              <div class="post-image">
+                <img
+                  src="/img/last-post5.jpg"
+                  alt="Яркие подушки в интерьере"
+                />
+              </div>
+              <div class="post-content">
+                <div class="post-category">
+                  <a href="#">LIFESTYLE INTERIOR ART</a>
+                </div>
+                <h2 class="post-title">
+                  <a href="#">Делаем модные принты на подушках для интерьера</a>
+                </h2>
+                <div class="post-meta">
+                  <span>10 июня 2019</span> <span>Неизвестный автор</span>
+                </div>
+                <p class="post-excerpt">
+                  Подушки для дивана целесообразнее заказать в съемных чехлах на
+                  молнии, если потребуется чистка подушек, проще снять чехлы,
+                  чем везти подушку в химчистку.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Сайдбар -->
+        <aside class="sidebar">
+          <section class="new-posts">
+            <h2 class="sidebar-title">Новые посты</h2>
+            <ul class="new-posts-list">
+              <li class="new-post-item">
+                <div class="new-post-image">
+                  <img src="/img/2.jpg" alt="Горный пейзаж" />
+                </div>
+                <div class="new-post-content">
+                  <time class="new-post-date" datetime="2019-06-14"
+                    >14 июня 2019</time
+                  >
+                  <h3 class="new-post-title">
+                    <a href="#">10 мест, ради которых стоит проснуться</a>
+                  </h3>
+                </div>
+              </li>
+              <li class="new-post-item">
+                <div class="new-post-image">
+                  <img src="/img/151.jpg" alt="Занятие йогой" />
+                </div>
+                <div class="new-post-content">
+                  <time class="new-post-date" datetime="2019-06-14"
+                    >14 июня 2019</time
+                  >
+                  <h3 class="new-post-title">
+                    <a href="#">Йога для домашних</a>
+                  </h3>
+                </div>
+              </li>
+              <li class="new-post-item">
+                <div class="new-post-image">
+                  <img src="/img/45.jpg" alt="Музыкальное место" />
+                </div>
+                <div class="new-post-content">
+                  <time class="new-post-date" datetime="2019-06-14"
+                    >14 июня 2019</time
+                  >
+                  <h3 class="new-post-title">
+                    <a href="#">Как мы превратили место в балкон</a>
+                  </h3>
+                </div>
+              </li>
+              <li class="new-post-item">
+                <div class="new-post-image">
+                  <img src="/img/501.jpg" alt="Винтажная посуда" />
+                </div>
+                <div class="new-post-content">
+                  <time class="new-post-date" datetime="2019-06-14"
+                    >14 июня 2019</time
+                  >
+                  <h3 class="new-post-title">
+                    <a href="#">Кулинарный подход к науке</a>
+                  </h3>
+                </div>
+              </li>
+              <li class="new-post-item">
+                <div class="new-post-image">
+                  <img src="/img/7.jpg" alt="Красивые волосы" />
+                </div>
+                <div class="new-post-content">
+                  <time class="new-post-date" datetime="2019-06-14"
+                    >14 июня 2019</time
+                  >
+                  <h3 class="new-post-title">
+                    <a href="#">Лучшие прически для распущенных волос</a>
+                  </h3>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <section class="search">
+            <form action="#" class="search-form" method="get">
+              <label for="search-field" class="visually-hidden"
+                >Поиск по блогу</label
+              >
+              <input
+                type="search"
+                id="search-field"
+                class="search-input"
+                placeholder="Найти..."
+                required
+              />
+              <button
+                class="search-button"
+                type="submit"
+                aria-label="Найти"
+              ></button>
+            </form>
+          </section>
+
+          <section class="newsletter">
+            <h2 class="sidebar-title">Рассылка</h2>
+            <form action="#" class="subscribe-form" method="post">
+              <label for="email-field" class="visually-hidden">Ваш email</label>
+              <input
+                type="email"
+                id="email-field"
+                class="subscribe-input"
+                placeholder="Ваш email-адрес"
+                required
+              />
+              <button class="subscribe-button" type="submit">
+                Подписаться
+              </button>
+            </form>
+          </section>
+
+          <section class="tags">
+            <h2 class="sidebar-title">Теги</h2>
+            <ul class="tags-list">
+              <li class="tag-item"><a href="#">FASHION</a></li>
+              <li class="tag-item"><a href="#">MUSIC</a></li>
+              <li class="tag-item"><a href="#">LIFESTYLE</a></li>
+              <li class="tag-item"><a href="#">ART</a></li>
+              <li class="tag-item"><a href="#">INTERIOR</a></li>
+              <li class="tag-item"><a href="#">TRAVEL</a></li>
+              <li class="tag-item"><a href="#">FOOD</a></li>
+              <li class="tag-item"><a href="#">HEALTH</a></li>
+            </ul>
+          </section>
+
+          <section class="topics">
+            <h2 class="sidebar-title">Темы</h2>
+            <ul class="topics-list">
+              <li class="topic-item">
+                <a href="#">Красота <span class="topic-count">12</span></a>
+              </li>
+              <li class="topic-item">
+                <a href="#">Здоровье <span class="topic-count">4</span></a>
+              </li>
+              <li class="topic-item">
+                <a href="#">Образ жизни <span class="topic-count">145</span></a>
+              </li>
+              <li class="topic-item">
+                <a href="#">Музыка <span class="topic-count">28</span></a>
+              </li>
+              <li class="topic-item">
+                <a href="#">Спорт <span class="topic-count">62</span></a>
+              </li>
+              <li class="topic-item">
+                <a href="#">Йога <span class="topic-count">8</span></a>
+              </li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+      <section class="products">
+        <div class="container">
+          <h2 class="products-title">Наши изделия</h2>
+          <div class="products-grid">
+            <!-- Карточка 1: Подушки на диван -->
+            <article class="product-card">
+              <div class="product-image">
+                <img src="/img/shop-item-desk1.jpg" alt="Подушки на диван" />
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Подушки на диван</h3>
+                <p class="product-description">
+                  Набор из двух подушек с модными принтами. Видео о создании
+                  <span class="highlight">здесь</span>.
+                </p>
+                <div class="product-price-wrapper">
+                  <div class="product-price">
+                    <span class="price-old">1000 ₽</span>
+                    <span class="price-current">800 ₽</span>
+                  </div>
+                  <a href="#" class="product-button">В магазин</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 2: Кукла «Зайчик» -->
+            <article class="product-card">
+              <div class="product-image">
+                <img src="/img/shop-item-desk2.jpg" alt="Кукла Зайчик" />
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Кукла «Зайчик»</h3>
+                <p class="product-description">
+                  Интерьерная рукодельная кукла «Зайчик», созданию которой
+                  посвящена
+                  <span class="highlight">весенняя серия постов</span> в блоге и
+                  несколько подкастов.
+                </p>
+                <div class="product-price-wrapper">
+                  <div class="product-price">
+                    <span class="price-current">3500 ₽</span>
+                  </div>
+                  <a href="#" class="product-button">В магазин</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 3: Шестиугольная рамка -->
+            <article class="product-card">
+              <div class="product-image">
+                <img src="/img/shop-item-desk3.jpg" alt="Шестиугольная рамка" />
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Шестиугольная рамка</h3>
+                <p class="product-description">
+                  Необычная рамка для украшения дома из видео
+                  <span class="highlight"
+                    >«Как сделать рамку из подручных средств за 30 минут»</span
+                  >
+                </p>
+                <div class="product-price-wrapper">
+                  <div class="product-price">
+                    <span class="price-old">500 ₽</span>
+                    <span class="price-current">400 ₽</span>
+                  </div>
+                  <a href="#" class="product-button">В магазин</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+      <div class="container-footer">
+        <ul class="socials">
+          <li>
+            <a href="#" class="social-link" aria-label="Dribbble"
+              ><img src="/svg/001-dribbble.svg" alt="Dribbble"
+            /></a>
+          </li>
+          <li>
+            <a href="#" class="social-link" aria-label="Pinterest"
+              ><img src="/svg/002-pinterest.svg" alt="Pinterest"
+            /></a>
+          </li>
+          <li>
+            <a href="#" class="social-link" aria-label="Tumblr"
+              ><img src="/svg/003-tumblr.svg" alt="Tumblr"
+            /></a>
+          </li>
+        </ul>
+      </div>
+      <div class="copyright">
+        <a href="#">Copyright © 2009-2019 City Blog LLC.</a>
+      </div>
+    </footer>
+
+    <!-- Всплывающая форма (pop-up) -->
+    <div class="popup popup_hidden">
+      <div class="popup-container">
+        <button class="popup-close" aria-label="Закрыть"></button>
+        <h2 class="popup-title">Ваш фидбек</h2>
+        <form class="popup-form" action="#" method="post">
+          <label class="popup-label">Как часто вы заходите на сайт?</label>
+          <select class="popup-select">
+            <option value="daily">Почти каждый день</option>
+            <option value="weekly">Раз в неделю</option>
+            <option value="monthly">Раз в месяц</option>
+          </select>
+          <fieldset class="popup-fieldset">
+            <legend class="popup-legend">
+              Вы подписаны на e-mail рассылку?
+            </legend>
+            <label class="popup-radio-label">
+              <input type="radio" name="subscribe" value="yes" checked /> Да
+            </label>
+            <label class="popup-radio-label">
+              <input type="radio" name="subscribe" value="no" /> Нет
+            </label>
+          </fieldset>
+          <label class="popup-label" for="feedback-text"
+            >Расскажите, какой контент вы хотели бы видеть на нашем
+            сайте?</label
+          >
+          <textarea
+            id="feedback-text"
+            class="popup-textarea"
+            placeholder="Может, больше рецептов?"
+          ></textarea>
+          <button class="popup-button" type="submit">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
