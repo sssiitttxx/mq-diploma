@@ -1,12 +1,12 @@
 @font-face {
   font-family: "Open Sans";
-  src: url("/fonts/OpenSans-Regular.woff") format("woff");
+  src: url("fonts/OpenSans-Regular.woff") format("woff");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: "Open Sans";
-  src: url("/fonts/OpenSans-Bold.woff") format("woff");
+  src: url("fonts/OpenSans-Bold.woff") format("woff");
   font-weight: 700;
   font-style: normal;
 }
@@ -59,7 +59,7 @@ img {
 }
 
 .header {
-  background: #000 url("/img/banner-bg.jpg") no-repeat center / cover;
+  background: #000 url("img/banner-bg.jpg") no-repeat center / cover;
   color: #fff;
   padding: 40px 0 120px;
   position: relative;
@@ -248,16 +248,16 @@ img {
 }
 
 .trend-card-1 {
-  background-image: url("/img/trend1.jpg");
+  background-image: url("img/trend1.jpg");
 }
 .trend-card-2 {
-  background-image: url("/img/trend2.jpg");
+  background-image: url("img/trend2.jpg");
 }
 .trend-card-3 {
-  background-image: url("/img/trend3.jpg");
+  background-image: url("img/trend3.jpg");
 }
 .trend-card-4 {
-  background-image: url("/img/trend4.jpg");
+  background-image: url("img/trend4.jpg");
 }
 
 .content-wrapper {
@@ -458,7 +458,7 @@ img {
 
 .search-button {
   width: 60px;
-  background: #b59f5b url("/svg/search.svg") no-repeat center;
+  background: #b59f5b url("svg/search.svg") no-repeat center;
   background-size: 20px;
   border: none;
   cursor: pointer;
@@ -769,7 +769,7 @@ img {
   right: 0;
   width: 20px;
   height: 20px;
-  background: url("/svg/form-x.svg") no-repeat center;
+  background: url("svg/form-x.svg") no-repeat center;
   background-size: contain;
   border: none;
   cursor: pointer;
@@ -812,7 +812,7 @@ img {
   font-family: inherit;
   font-size: 14px;
   appearance: none;
-  background-image: url("/svg/form-arrows.svg");
+  background-image: url("svg/form-arrows.svg");
   background-repeat: no-repeat;
   background-position: right 15px center;
   background-size: 12px;
@@ -875,7 +875,7 @@ img {
   .header {
     padding: 30px 0 100px;
     background-position: center;
-    background: url("/img/banner-bg-tablet.jpg") no-repeat center / cover;
+    background: url("img/banner-bg-tablet.jpg") no-repeat center / cover;
   }
 
   .header-top {
@@ -968,7 +968,7 @@ img {
 
   .header {
     padding: 30px 0 200px;
-    background-image: url("/img/banner-mobile.jpg");
+    background-image: url("img/banner-mobile.jpg");
     position: relative;
   }
 
