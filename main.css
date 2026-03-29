@@ -201,6 +201,7 @@ img {
   background-size: cover;
   background-position: center;
   position: relative;
+  overflow: hidden;
 }
 
 .trend-card::before {
@@ -229,6 +230,11 @@ img {
   border: 3px solid rgba(181, 159, 91, 0.7);
   padding: 30px 25px;
   background-color: rgba(0, 0, 0, 0.3);
+
+  overflow: hidden;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-height: calc(100% - 40px);
 }
 
 .trend-category {
@@ -237,6 +243,15 @@ img {
   color: #b59f5b;
   text-transform: uppercase;
   margin-bottom: 10px;
+}
+
+.trend-card:hover .trend-content {
+  border-color: #b59f5b;
+  transition: border-color 0.2s ease;
+}
+
+.trend-card:hover .trend-category {
+  text-decoration: underline;
 }
 
 .trend-title {
